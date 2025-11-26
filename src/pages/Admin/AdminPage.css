@@ -1,0 +1,46 @@
+.page-container{
+    display: flex;
+    flex-grow: 1;
+    background-color: #FBFDF2;
+}
+
+.page-content{
+    display: flex;
+    padding: 16px 8px;
+    width: 100%;
+    margin: 0;
+    flex-direction: column;
+}
+
+
+.dashboard-cards-container{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    flex-grow: 1;
+    flex-wrap: wrap;
+    width: 100%;
+}
+
+.table-container{
+    flex-grow: 1;
+    margin: 1rem;
+}
+
+.search-sort-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 1rem 2rem;
+}
+
+.search-input {
+  padding: 0.5rem;
+  width: 50%;
+  font-size: 1rem;
+}
+
+.sort-dropdown {
+  padding: 0.5rem;
+  font-size: 1rem;
+}
